@@ -161,26 +161,23 @@ export default function HomePage() {
                     key={service.slug}
                     onMouseEnter={() => setActiveServiceIdx(idx)}
                     onClick={() => setActiveServiceIdx(idx)}
-                    className={`py-6 px-5 cursor-pointer transition-colors duration-200 border-l-4 ${
-                      isActive
-                        ? 'bg-[#F5F5F5] border-l-[#E10613]'
-                        : 'bg-[#FFFFFF] border-l-transparent hover:bg-[#F5F5F5]/60'
-                    }`}
+                    className={`py-6 px-5 cursor-pointer transition-colors duration-200 border-l-4 ${isActive
+                      ? 'bg-[#F5F5F5] border-l-[#E10613]'
+                      : 'bg-[#FFFFFF] border-l-transparent hover:bg-[#F5F5F5]/60'
+                      }`}
                   >
                     <div className="flex items-center justify-between gap-4">
                       <h3
-                        className={`font-display text-2xl sm:text-[28px] font-bold transition-colors ${
-                          isActive
-                            ? 'text-[#080808]'
-                            : 'text-[#8A8A8A] hover:text-[#080808]'
-                        }`}
+                        className={`font-display text-2xl sm:text-[28px] font-bold transition-colors ${isActive
+                          ? 'text-[#080808]'
+                          : 'text-[#8A8A8A] hover:text-[#080808]'
+                          }`}
                       >
                         {service.title}
                       </h3>
                       <ArrowUpRight
-                        className={`w-5 h-5 shrink-0 transition-colors ${
-                          isActive ? 'text-[#E10613]' : 'text-[#E5E5E5]'
-                        }`}
+                        className={`w-5 h-5 shrink-0 transition-colors ${isActive ? 'text-[#E10613]' : 'text-[#E5E5E5]'
+                          }`}
                       />
                     </div>
 
@@ -370,17 +367,15 @@ export default function HomePage() {
                           type="button"
                           onMouseEnter={() => setActiveAreaIdx(idx)}
                           onClick={() => setActiveAreaIdx(idx)}
-                          className={`relative font-display text-2xl sm:text-3xl font-bold tracking-tight cursor-pointer transition-colors duration-150 pb-1 ${
-                            isSelected
-                              ? 'text-[#E10613]'
-                              : 'text-[#FFFFFF] hover:text-[#E10613]'
-                          }`}
+                          className={`relative font-display text-2xl sm:text-3xl font-bold tracking-tight cursor-pointer transition-colors duration-150 pb-1 ${isSelected
+                            ? 'text-[#E10613]'
+                            : 'text-[#FFFFFF] hover:text-[#E10613]'
+                            }`}
                         >
                           {area.name}
                           <span
-                            className={`absolute left-0 bottom-0 h-[2px] w-full bg-[#E10613] origin-left transition-transform duration-200 ${
-                              isSelected ? 'scale-x-100' : 'scale-x-0'
-                            }`}
+                            className={`absolute left-0 bottom-0 h-[2px] w-full bg-[#E10613] origin-left transition-transform duration-200 ${isSelected ? 'scale-x-100' : 'scale-x-0'
+                              }`}
                           />
                         </button>
                       )

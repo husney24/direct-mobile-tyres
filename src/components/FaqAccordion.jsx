@@ -17,11 +17,10 @@ export default function FaqAccordion({ items = [] }) {
               className="w-full py-5 px-1 sm:px-2 flex items-center justify-between gap-6 text-left cursor-pointer group"
             >
               <span
-                className={`font-display text-base sm:text-lg font-bold transition-colors ${
-                  isOpen
-                    ? 'text-[#E10613]'
-                    : 'text-[#080808] group-hover:text-[#E10613]'
-                }`}
+                className={`font-display text-base sm:text-lg font-bold transition-colors ${isOpen
+                  ? 'text-[#E10613]'
+                  : 'text-[#080808] group-hover:text-[#E10613]'
+                  }`}
               >
                 {item.q}
               </span>

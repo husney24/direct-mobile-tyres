@@ -56,13 +56,11 @@ export default function Header() {
       : 'bg-[#FFFFFF] border-b border-[#080808]/12'
 
   const linkClass = (isActive) =>
-    `relative py-2 text-[12px] font-semibold uppercase tracking-[0.14em] transition-colors duration-150 ${
-      isActive ? 'text-[#080808]' : 'text-[#5A606D] hover:text-[#080808]'
+    `relative py-2 text-[12px] font-semibold uppercase tracking-[0.14em] transition-colors duration-150 ${isActive ? 'text-[#080808]' : 'text-[#5A606D] hover:text-[#080808]'
     }`
 
   const underlineClass = (isActive) =>
-    `absolute bottom-0 left-0 h-[2px] w-full bg-[#E10613] origin-left transition-transform duration-200 ${
-      isActive ? 'scale-x-100' : 'scale-x-0 group-hover:scale-x-100'
+    `absolute bottom-0 left-0 h-[2px] w-full bg-[#E10613] origin-left transition-transform duration-200 ${isActive ? 'scale-x-100' : 'scale-x-0 group-hover:scale-x-100'
     }`
 
   return (
@@ -115,9 +113,8 @@ export default function Header() {
             >
               <span>Services</span>
               <ChevronDown
-                className={`w-3.5 h-3.5 transition-transform duration-200 ${
-                  servicesOpen ? 'rotate-180 text-[#E10613]' : ''
-                }`}
+                className={`w-3.5 h-3.5 transition-transform duration-200 ${servicesOpen ? 'rotate-180 text-[#E10613]' : ''
+                  }`}
               />
               <span
                 className={underlineClass(
@@ -242,8 +239,7 @@ export default function Header() {
               to="/"
               end
               className={({ isActive }) =>
-                `py-3.5 text-sm font-semibold uppercase tracking-[0.12em] ${
-                  isActive ? 'text-[#E10613]' : 'text-[#080808]'
+                `py-3.5 text-sm font-semibold uppercase tracking-[0.12em] ${isActive ? 'text-[#E10613]' : 'text-[#080808]'
                 }`
               }
             >
@@ -258,9 +254,8 @@ export default function Header() {
               >
                 <span>Services</span>
                 <ChevronDown
-                  className={`w-4 h-4 transition-transform ${
-                    mobileServicesOpen ? 'rotate-180 text-[#E10613]' : ''
-                  }`}
+                  className={`w-4 h-4 transition-transform ${mobileServicesOpen ? 'rotate-180 text-[#E10613]' : ''
+                    }`}
                 />
               </button>
               {mobileServicesOpen && (
@@ -287,8 +282,7 @@ export default function Header() {
             <NavLink
               to="/areas"
               className={({ isActive }) =>
-                `py-3.5 text-sm font-semibold uppercase tracking-[0.12em] ${
-                  isActive ? 'text-[#E10613]' : 'text-[#080808]'
+                `py-3.5 text-sm font-semibold uppercase tracking-[0.12em] ${isActive ? 'text-[#E10613]' : 'text-[#080808]'
                 }`
               }
             >
@@ -298,8 +292,7 @@ export default function Header() {
             <NavLink
               to="/about"
               className={({ isActive }) =>
-                `py-3.5 text-sm font-semibold uppercase tracking-[0.12em] ${
-                  isActive ? 'text-[#E10613]' : 'text-[#080808]'
+                `py-3.5 text-sm font-semibold uppercase tracking-[0.12em] ${isActive ? 'text-[#E10613]' : 'text-[#080808]'
                 }`
               }
             >
@@ -309,8 +302,7 @@ export default function Header() {
             <NavLink
               to="/reviews"
               className={({ isActive }) =>
-                `py-3.5 text-sm font-semibold uppercase tracking-[0.12em] ${
-                  isActive ? 'text-[#E10613]' : 'text-[#080808]'
+                `py-3.5 text-sm font-semibold uppercase tracking-[0.12em] ${isActive ? 'text-[#E10613]' : 'text-[#080808]'
                 }`
               }
             >
@@ -320,8 +312,7 @@ export default function Header() {
             <NavLink
               to="/contact"
               className={({ isActive }) =>
-                `py-3.5 text-sm font-semibold uppercase tracking-[0.12em] ${
-                  isActive ? 'text-[#E10613]' : 'text-[#080808]'
+                `py-3.5 text-sm font-semibold uppercase tracking-[0.12em] ${isActive ? 'text-[#E10613]' : 'text-[#080808]'
                 }`
               }
             >

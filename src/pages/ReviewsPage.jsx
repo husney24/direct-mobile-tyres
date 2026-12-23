@@ -77,8 +77,6 @@ export default function ReviewsPage() {
                 <GoogleVerifiedBadge className="w-5 h-5" />
               </div>
               <h1 className="font-display text-[48px] sm:text-[72px] xl:text-[86px] font-bold leading-[0.9] tracking-[-0.045em] uppercase">
-                REAL
-                <br />
                 <span className="text-[#E10613]">REVIEWS.</span>
               </h1>
             </div>

@@ -93,22 +93,20 @@ export default function ServicesPage() {
         return (
           <section
             key={service.slug}
-            className={`py-20 sm:py-24 border-b ${
-              isDark
-                ? 'bg-[#080808] text-[#FFFFFF] border-white/10'
-                : 'bg-[#FFFFFF] text-[#080808] border-[#E5E5E5]'
-            }`}
+            className={`py-20 sm:py-24 border-b ${isDark
+              ? 'bg-[#080808] text-[#FFFFFF] border-white/10'
+              : 'bg-[#FFFFFF] text-[#080808] border-[#E5E5E5]'
+              }`}
           >
             <div className="max-w-[1440px] mx-auto px-5 sm:px-8 grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-center">
               <div
                 className={`lg:col-span-6 ${idx % 2 === 1 ? 'lg:order-2' : ''}`}
               >
                 <div
-                  className={`aspect-[4/3] w-full overflow-hidden border ${
-                    isDark
-                      ? 'border-white/20 shadow-[6px_6px_0px_#E10613]'
-                      : 'border-[#080808] shadow-[6px_6px_0px_#080808]'
-                  } bg-[#111111]`}
+                  className={`aspect-[4/3] w-full overflow-hidden border ${isDark
+                    ? 'border-white/20 shadow-[6px_6px_0px_#E10613]'
+                    : 'border-[#080808] shadow-[6px_6px_0px_#080808]'
+                    } bg-[#111111]`}
                 >
                   <img
                     src={service.image}
@@ -121,26 +119,23 @@ export default function ServicesPage() {
 
               <div className="lg:col-span-6">
                 <h2
-                  className={`font-display text-3xl sm:text-5xl font-bold leading-[1.02] tracking-tight ${
-                    isDark ? 'text-[#FFFFFF]' : 'text-[#080808]'
-                  }`}
+                  className={`font-display text-3xl sm:text-5xl font-bold leading-[1.02] tracking-tight ${isDark ? 'text-[#FFFFFF]' : 'text-[#080808]'
+                    }`}
                 >
                   {service.title}
                 </h2>
                 <p
-                  className={`mt-5 text-sm sm:text-base leading-relaxed ${
-                    isDark ? 'text-[#8A8A8A]' : 'text-[#5A606D]'
-                  }`}
+                  className={`mt-5 text-sm sm:text-base leading-relaxed ${isDark ? 'text-[#8A8A8A]' : 'text-[#5A606D]'
+                    }`}
                 >
                   {service.fullDesc}
                 </p>
 
                 <ul
-                  className={`mt-7 pt-6 border-t space-y-3 text-sm ${
-                    isDark
-                      ? 'border-white/15 text-white/90'
-                      : 'border-[#E5E5E5] text-[#080808]'
-                  }`}
+                  className={`mt-7 pt-6 border-t space-y-3 text-sm ${isDark
+                    ? 'border-white/15 text-white/90'
+                    : 'border-[#E5E5E5] text-[#080808]'
+                    }`}
                 >
                   {service.highlights.map((item) => (
                     <li key={item} className="flex items-start gap-3">
@@ -153,11 +148,10 @@ export default function ServicesPage() {
                 <div className="mt-9 flex flex-wrap items-center gap-3">
                   <Link
                     to={`/services/${service.slug}`}
-                    className={`inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-[0.14em] px-7 py-4 transition-colors ${
-                      isDark
-                        ? 'bg-[#FFFFFF] text-[#080808] hover:bg-[#E10613] hover:text-[#FFFFFF]'
-                        : 'bg-[#080808] text-[#FFFFFF] hover:bg-[#E10613]'
-                    }`}
+                    className={`inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-[0.14em] px-7 py-4 transition-colors ${isDark
+                      ? 'bg-[#FFFFFF] text-[#080808] hover:bg-[#E10613] hover:text-[#FFFFFF]'
+                      : 'bg-[#080808] text-[#FFFFFF] hover:bg-[#E10613]'
+                      }`}
                   >
                     <span>Explore Service</span>
                     <ArrowRight className="w-4 h-4" />
@@ -171,11 +165,10 @@ export default function ServicesPage() {
                   </a>
                   <Link
                     to={`/contact?service=${encodeURIComponent(service.title)}`}
-                    className={`inline-flex items-center gap-1.5 text-xs font-semibold uppercase tracking-[0.14em] px-4 py-4 border-b transition-colors ${
-                      isDark
-                        ? 'text-white/80 border-white/30 hover:text-[#E10613] hover:border-[#E10613]'
-                        : 'text-[#080808] border-[#080808] hover:text-[#E10613] hover:border-[#E10613]'
-                    }`}
+                    className={`inline-flex items-center gap-1.5 text-xs font-semibold uppercase tracking-[0.14em] px-4 py-4 border-b transition-colors ${isDark
+                      ? 'text-white/80 border-white/30 hover:text-[#E10613] hover:border-[#E10613]'
+                      : 'text-[#080808] border-[#080808] hover:text-[#E10613] hover:border-[#E10613]'
+                      }`}
                   >
                     <span>Enquire</span>
                     <ArrowUpRight className="w-3.5 h-3.5" />

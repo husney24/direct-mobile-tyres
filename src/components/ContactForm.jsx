@@ -39,7 +39,7 @@ export default function ContactForm({ defaultLocation = '', defaultService = '' 
 
   const validate = () => {
     const nextErrors = {}
-    if (!form.fullName.trim()) nextErrors.fullName = 'Full name is required.'
+    if (!form.fullName.trim()) nextErrors.fullName = 'Name is required.'
     if (!form.phone.trim() || form.phone.trim().length < 7) {
       nextErrors.phone = 'Enter a valid UK phone number.'
     }
@@ -58,7 +58,7 @@ export default function ContactForm({ defaultLocation = '', defaultService = '' 
   const buildMessageBody = () => {
     return [
       'Direct Mobile Tyres — Service Enquiry',
-      `Full Name: ${form.fullName.trim()}`,
+      `Name: ${form.fullName.trim()}`,
       `Phone: ${form.phone.trim()}`,
       form.email.trim() ? `Email: ${form.email.trim()}` : null,
       form.vehicleMake.trim() ? `Vehicle Make: ${form.vehicleMake.trim()}` : null,
@@ -162,14 +162,14 @@ export default function ContactForm({ defaultLocation = '', defaultService = '' 
       <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
         <div>
           <label htmlFor="fullName" className={labelBase}>
-            Full Name *
+            Name *
           </label>
           <input
             id="fullName"
             type="text"
             value={form.fullName}
             onChange={handleChange('fullName')}
-            placeholder="Your full name"
+            placeholder="Your name"
             className={`${inputBase} ${errors.fullName ? 'border-[#E10613]' : ''}`}
           />
           {errors.fullName && (
